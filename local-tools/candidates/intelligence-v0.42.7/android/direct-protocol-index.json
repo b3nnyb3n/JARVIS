@@ -1,0 +1,182 @@
+{
+  "schema": "jarvis.mobile-command/2",
+  "notice": "Generated from the sole PC command contract; execution operations remain excluded.",
+  "operations": {
+    "snapshot": {
+      "arguments": [
+        "session"
+      ],
+      "mutation": false,
+      "capability": "read"
+    },
+    "events": {
+      "arguments": [
+        "after"
+      ],
+      "mutation": false,
+      "capability": "read"
+    },
+    "outcome": {
+      "arguments": [
+        "command_id"
+      ],
+      "mutation": false,
+      "capability": "read"
+    },
+    "task.create": {
+      "arguments": [
+        "model",
+        "next_action",
+        "objective"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "task.edit": {
+      "arguments": [
+        "changes",
+        "head",
+        "reason",
+        "task_id"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "task.decide": {
+      "arguments": [
+        "head",
+        "reason",
+        "state",
+        "task_id"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "session.create": {
+      "arguments": [
+        "title"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "policy.propose": {
+      "arguments": [
+        "binding",
+        "reason",
+        "rules"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "policy.review": {
+      "arguments": [
+        "binding",
+        "rules"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "note.create": {
+      "arguments": [
+        "text"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "note.review": {
+      "arguments": [
+        "binding",
+        "note_id"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "context.preview": {
+      "arguments": [
+        "history_ids",
+        "model",
+        "note_ids",
+        "session",
+        "task_id"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "context.stage": {
+      "arguments": [
+        "preview_binding"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "request.prepare": {
+      "arguments": [
+        "stage_id",
+        "task_head",
+        "task_id"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "request.inspect": {
+      "arguments": [
+        "preparation_id"
+      ],
+      "mutation": false,
+      "capability": "read"
+    },
+    "delivery.close": {
+      "arguments": [
+        "pending"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "conversation.create": {
+      "arguments": [
+        "title"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "conversation.preview": {
+      "arguments": [
+        "conversation_id",
+        "history_ids",
+        "model",
+        "note_ids",
+        "task_head",
+        "task_id",
+        "text"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "conversation.stage": {
+      "arguments": [
+        "preview_binding"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "conversation.prepare": {
+      "arguments": [
+        "conversation_id",
+        "stage_id",
+        "task_head",
+        "task_id"
+      ],
+      "mutation": true,
+      "capability": "prepare"
+    },
+    "conversation.page": {
+      "arguments": [
+        "conversation_id",
+        "cursor",
+        "limit"
+      ],
+      "mutation": false,
+      "capability": "read"
+    }
+  }
+}
