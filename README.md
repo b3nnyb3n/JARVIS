@@ -1,5 +1,5 @@
 # JARVIS
-
+I'm at the grab everything phase. Putting stuff in place. Early early early release....  
 This private repository contains Windows and Android source from the JARVIS project. The reviewed files retain their original relative paths across historical releases and development candidates.
 
 - [Windows application modules, release 0.42.68-r2](local-tools/candidates/intelligence-v0.42.68-r2/jarvis/)
