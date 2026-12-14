@@ -1,0 +1,34 @@
+{
+  "schema": "jarvis.public-source-selection/1",
+  "name": "android-daily-run013-reference",
+  "purpose": "Four reference helpers from the qualified detached Android patch chain",
+  "file_count": 4,
+  "complete_application": false,
+  "full_patch_chain": false,
+  "files": [
+    {
+      "path": "android/app/src/main/java/local/jarvis/nativeapp/DailyTurn.kt",
+      "bytes": 8366,
+      "sha256": "371e16141a76eee1bd00661834e227dacff98da7b23eb6dd5d9709b1d1bed8f6",
+      "fidelity": "Qualified CRLF mount reproduced from published LF content; line-ending difference only"
+    },
+    {
+      "path": "android/app/src/main/java/local/jarvis/nativeapp/DailyComposer.kt",
+      "bytes": 2590,
+      "sha256": "58eff03b0e1fc2cc78dbc1c6cf4ec2bd7dcea4df1e2987af5ede86686b4aa39a",
+      "fidelity": "Qualified CRLF mount reproduced from published LF content; line-ending difference only"
+    },
+    {
+      "path": "android/app/src/main/java/local/jarvis/nativeapp/DailyEnrollment.kt",
+      "bytes": 2773,
+      "sha256": "1af5b9ea298af92a626cabf67b6a9925fc3e57f545529f49ed67c49b1d5baa24",
+      "fidelity": "Exact qualified bytes"
+    },
+    {
+      "path": "android/app/src/main/java/local/jarvis/nativeapp/DailyEnrollmentAndroid.kt",
+      "bytes": 6573,
+      "sha256": "51225e96dece36985fdc67521fa73ed74a773a8a9bebdeabc57826755c9faea0",
+      "fidelity": "Exact qualified bytes"
+    }
+  ]
+}

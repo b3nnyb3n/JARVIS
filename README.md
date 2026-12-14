@@ -1,9 +1,43 @@
 # JARVIS
-I'm at the grab everything phase. Putting stuff in place. Early early early release....  
-This private repository contains Windows and Android source from the JARVIS project. The reviewed files retain their original relative paths across historical releases and development candidates.
 
-- [Windows application modules, release 0.42.68-r2](local-tools/candidates/intelligence-v0.42.68-r2/jarvis/)
-- [Android tablet application sources, release 0.47.0](local-tools/candidates/intelligence-v0.47.0/android/app/src/main/java/local/jarvis/nativeapp/)
-- [Android integration candidate](local-tools/candidates/intelligence-android-integration-003/android/)
+I'm at the grab everything phase. Putting stuff in place. Early early early release....
 
-The current snapshot covers selected source files. Running or rebuilding the complete applications requires additional modules, dependencies and local configuration. Signing material, credentials, personal databases, case evidence and chat history stay local.
+JARVIS is an evolving Windows assistant and Android tablet companion. This **public repository is a selected source archive**, including historical releases, detached development candidates and qualification work. It is not a complete installation or a single buildable application.
+
+## Current position — 15 December 2026
+
+| Area | Recorded position | Where to start |
+| --- | --- | --- |
+| Windows | Selected local application baseline **0.42.68-r2**. Conversation, saved results, contextual reuse, Windows commands and spoken replies have recorded local walkthroughs. | [Windows modules](local-tools/candidates/intelligence-v0.42.68-r2/jarvis/) |
+| Android tablet | Application baseline **0.47.0**. Later daily-profile, enrollment, composer and recovery work has focused offline qualification. The combined physical daily conversation finish remains open. | [Baseline Android sources](local-tools/candidates/intelligence-v0.47.0/android/app/src/main/java/local/jarvis/nativeapp/) · [Android status and flow](docs/PROJECT_STATUS.md#android-daily-integration) |
+| Android NPU | Separate **0.2.3-harness / build007** completed one bounded CPU-reference / retained-NPU pilot. Windows verified its signed app-reported result; Architecture independently accepted and closed that normal-path milestone. | [Detailed NPU report](docs/npu/BUILD007.md) · [NPU reference source](local-tools/candidates/android-npu-harness-build007/) |
+
+## Added in this update
+
+- **18 NPU source files:** Android lifecycle and journal logic, the native LiteRT bridge, signed evidence packaging, Windows collection and verification, and selected synthetic test sources.
+- **Four missing Android daily-integration helpers:** exact-turn reads and profile binding, ordinary-message construction, enrollment protocol and Android setup storage/controller. These are published separately as [run-013 reference fragments](local-tools/candidates/android-daily-run013-reference/).
+- [Machine-readable NPU measurements](docs/npu/build007-measurements.json), with initialization, invocation and output-read timings kept separate.
+- [Project status and remaining integration work](docs/PROJECT_STATUS.md), distinguishing installed baselines, offline results and physical acceptance.
+
+The existing [integration-003 directory](local-tools/candidates/intelligence-android-integration-003/android/) and the later run-013 qualification are different snapshots. Neither that directory nor the new four-file reference subset represents the entire later Android candidate.
+
+## NPU result at a glance
+
+One fixed synthetic input was run once on CPU and twice on the same compiled NPU instance and buffers.
+
+| Observation | CPU reference | NPU first use | NPU retained use |
+| --- | ---: | ---: | ---: |
+| Synchronous invocation | 119.783077 ms | 11.081231 ms | 8.511077 ms |
+| Output read | 0.393923 ms | 8.201154 ms | 11.329615 ms |
+
+NPU initialization was **1620.068692 ms**. Both NPU outputs matched each other and passed the recorded CPU comparison limits. These are observations from one pilot, not a sustained benchmark or an end-to-end acceleration claim. The [full report](docs/npu/BUILD007.md#measurements) explains the evidence and limitations.
+
+## Repository boundaries
+
+Running or rebuilding the complete applications requires additional modules, dependencies and local configuration. The NPU selection is a non-deployable reference snapshot: installation bindings, grant issuance, generated configuration, native binaries, model assets and some dependencies are intentionally absent.
+
+Signing material, credentials, live databases, private evidence, device bindings and chat history remain local. This publication changes source visibility and documentation; it does not install an app, enable a listener, issue a grant or activate a model.
+
+Source manifests identify the bytes actually published. Raw physical evidence remains privately retained, so the public measurements are an attributed summary rather than a self-contained reproduction of the signed pilot.
+
+Repository licensing is unchanged by this update. External runtimes, SDKs and models are not included in the new source selections.

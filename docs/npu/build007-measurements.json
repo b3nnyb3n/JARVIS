@@ -1,0 +1,83 @@
+{
+  "schema": "jarvis.public-npu-measurements/1",
+  "publication_date": "2026-12-15",
+  "harness": {
+    "version": "0.2.3-harness",
+    "build": "007",
+    "version_code": 4,
+    "receiver": "006",
+    "separate_from_daily_android": true
+  },
+  "disposition": "CLOSED_ACCEPTED_BOUNDED_PHYSICAL_NORMAL_PILOT",
+  "evidence_class": "VERIFIED_APP_REPORTED_NORMAL_PILOT",
+  "public_summary": true,
+  "independent_public_signature_revalidation_possible": false,
+  "source": "Aggregate projection of the privately retained, Windows-verified and Architecture-accepted physical result.",
+  "workload": "One fixed synthetic input, one CPU reference and two successful NPU jobs sharing one compiled NPU instance and buffers.",
+  "timing_unit": "ms",
+  "initialization_by_backend": {
+    "CPU": 36.449,
+    "NPU": 1620.068692
+  },
+  "jobs": [
+    {
+      "use": "CPU reference",
+      "synchronous_run": 119.783077,
+      "output_read": 0.393923
+    },
+    {
+      "use": "NPU first use",
+      "synchronous_run": 11.081231,
+      "output_read": 8.201154
+    },
+    {
+      "use": "NPU retained",
+      "synchronous_run": 8.511077,
+      "output_read": 11.329615
+    }
+  ],
+  "both_npu_vs_cpu": {
+    "cpu_rms": 1.5305065155555373,
+    "relative_l2": 0.0041058987305061,
+    "max_abs": 0.13132327795028687,
+    "argmax_agreement": 1,
+    "passed": true
+  },
+  "matching_npu_outputs": true,
+  "runtime_graph": {
+    "npu_nodes": 1,
+    "total_nodes": 1,
+    "partitions": 1
+  },
+  "ledger_confirmed": 26,
+  "resource_samples_valid": 27,
+  "resource_samples_total": 27,
+  "peak_sampled_pss_kib": 225282,
+  "max_reported_thermal_status": 0,
+  "derived_sums": {
+    "description": "Arithmetic sum of synchronous invocation and output read only; excludes initialization and all other phases.",
+    "unit": "ms",
+    "cpu_reference": 120.177,
+    "npu_first": 19.282385,
+    "npu_retained": 19.840692
+  },
+  "boundaries": {
+    "normal_path_sessions": 1,
+    "cpu_jobs": 1,
+    "npu_jobs": 2,
+    "npu_compiled_instances": 1,
+    "npu_second_job_retains_instance_and_buffers": true,
+    "release_calls_returned": true,
+    "physical_deallocation": "UNKNOWN",
+    "process_exit": "UNKNOWN",
+    "physical_silicon": "UNOBSERVED",
+    "cache_state": "UNOBSERVED",
+    "energy": "UNMEASURED",
+    "continuous_resource_coverage": false,
+    "auto_retry": false,
+    "daily_android_conversation_accepted": false,
+    "production_npu_integration_accepted": false
+  },
+  "provenance_limit": "The documented continuation closed the existing pilot only; it was not independently authenticated as fresh renewal and creates no precedent.",
+  "privacy": "Operational IDs, device/firmware profiles, local paths, raw evidence fingerprints, grants, keys and exact clocks are omitted."
+}

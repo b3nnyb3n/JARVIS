@@ -22,3 +22,14 @@ local.properties
 /local-tools/private/
 /local-tools/pc-workspace/
 /local-tools/pc-workspace-backups/
+
+# Local NPU authorization, device bindings and signed evidence
+*.jgrant
+*.jproof
+*.jnpu
+*.dpapi
+authority.spki
+operator-authority.spki
+ACCEPTED-SUCCESSOR.json
+ProbeConfig.java
+**/receiver-*/RELEASE.json

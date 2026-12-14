@@ -1,0 +1,100 @@
+{
+  "schema": "jarvis.public-source-selection/1",
+  "name": "android-npu-harness-build007",
+  "purpose": "Non-deployable first-party reference source",
+  "file_count": 18,
+  "source_fidelity": "Selected files are byte-identical to the privately retained pinned candidate.",
+  "operational_assets_included": false,
+  "files": [
+    {
+      "path": "project/AndroidManifest.xml",
+      "bytes": 1358,
+      "sha256": "6f6451c73f37132f4ec089883398baee3b114ec8ce4e6d6ce2afa7c1cd44a3eb"
+    },
+    {
+      "path": "project/EvidencePack.java",
+      "bytes": 4189,
+      "sha256": "55ae2c0b4947ffa6ab3ba90907e478f0eef2e7ed962d549524395d6aa67bbff4"
+    },
+    {
+      "path": "project/Exchange.java",
+      "bytes": 6782,
+      "sha256": "a596abd9f6e31492e8be830275a7ce9e35b8c2d5533cf2c99dde11016484f0e2"
+    },
+    {
+      "path": "project/Journal.java",
+      "bytes": 4322,
+      "sha256": "f4f3df33fe9365b56cc019e641556262bdb979e591d1f0ce9553a2fabd9d67f6"
+    },
+    {
+      "path": "project/MainActivity.java",
+      "bytes": 30727,
+      "sha256": "e78d7371c6a49388e61b1ab9ff8f0b1014136d6c1c0e61d1c05c3811bd8b632c"
+    },
+    {
+      "path": "project/observation.hpp",
+      "bytes": 1440,
+      "sha256": "f316c1ad4d65ed9600e6c2f787fff6adf1053a4a11d4ce2de4178f3b0de99769"
+    },
+    {
+      "path": "project/Pilot.java",
+      "bytes": 4588,
+      "sha256": "da862a177f165642a12b942a43e51639c6a32acb669298c6e3bb47ce1455d3e8"
+    },
+    {
+      "path": "project/PrivateChallenge.java",
+      "bytes": 1900,
+      "sha256": "c621922275f5eff3a557819e4d26a658463338431fd63da25b300a8928b312dc"
+    },
+    {
+      "path": "project/probe.cpp",
+      "bytes": 17477,
+      "sha256": "3017fb6b616e92e6e25d5f90c5c268af0a49d3b47d5db4bfd220a9a9b32d03ac"
+    },
+    {
+      "path": "project/SampleScope.java",
+      "bytes": 911,
+      "sha256": "8292ad79857ad2545e3a17ff72184e90967d7655afa09c4951db8acbe077cac6"
+    },
+    {
+      "path": "receiver-006/pc/collect.cjs",
+      "bytes": 4762,
+      "sha256": "e1e138417aaca4db27b564a25627d0258bcdd9a0488ee7d704eac73da89b7600"
+    },
+    {
+      "path": "receiver-006/pc/mtp-read.ps1",
+      "bytes": 4510,
+      "sha256": "7f3a99be66726d023ecbe1e568f522df6199d8128fb98b808e5fa1c6634c8862"
+    },
+    {
+      "path": "receiver-006/pc/normal-evidence.cjs",
+      "bytes": 6218,
+      "sha256": "d94154b2f39e79b71ff1e3dab3f2f30ae5aa9443ba0f396faae2263e4d85e62a"
+    },
+    {
+      "path": "receiver-006/tests/challenge-check.ps1",
+      "bytes": 1119,
+      "sha256": "d872b48e88509b359daccd9029ff0e02cae7ab021fda8a0deb4e8172ee72b0e9"
+    },
+    {
+      "path": "receiver-006/tests/ChallengeCheck.java",
+      "bytes": 2091,
+      "sha256": "57af2925f503a2a099bdea69df5df75ec9513714c457fdfff4c7ce6b3e2038d1"
+    },
+    {
+      "path": "receiver-006/tests/FlowFixture.java",
+      "bytes": 2427,
+      "sha256": "dfc0b2f44c7176db99508dd47eccb5f27d89b2bbe0ac6a72d1cb08feb8968df3"
+    },
+    {
+      "path": "receiver-006/tests/mtp-frame.cjs",
+      "bytes": 1169,
+      "sha256": "1f68d95ca086c8e281c3f1c288dbd96eb67e19af9378d61ee91ec28a9d6140f9"
+    },
+    {
+      "path": "receiver-006/tests/mtp-read.ps1",
+      "bytes": 4253,
+      "sha256": "7ca57a6946cf36b0f5736538a518ced59680b6a3654768f94ffbfe77fb698858"
+    }
+  ]
+}
