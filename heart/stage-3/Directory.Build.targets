@@ -1,0 +1,4 @@
+<Project>
+  <!-- The WebView2 package also brings a part for another kind of window, which JARVIS does not use. -->
+  <Target Name="NoWpf" BeforeTargets="ResolveAssemblyReferences"><ItemGroup><Reference Remove="@(Reference)" Condition="'%(Filename)' == 'Microsoft.Web.WebView2.Wpf'" /></ItemGroup></Target>
+</Project>

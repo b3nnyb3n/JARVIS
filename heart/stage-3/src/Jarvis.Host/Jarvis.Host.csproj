@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>WinExe</OutputType><UseWindowsForms>true</UseWindowsForms></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Jarvis.Contracts\Jarvis.Contracts.csproj" />
+    <ProjectReference Include="..\Jarvis.Records\Jarvis.Records.csproj" />
+    <ProjectReference Include="..\Jarvis.Core\Jarvis.Core.csproj" />
+    <ProjectReference Include="..\Jarvis.FakeWorker\Jarvis.FakeWorker.csproj" />
+    <ProjectReference Include="..\Jarvis.Starter\Jarvis.Starter.csproj" />
+    <ProjectReference Include="..\Jarvis.Screen\Jarvis.Screen.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\Jarvis.Contracts\Jarvis.Contracts.csproj" />
+    <ProjectReference Include="..\Jarvis.Records\Jarvis.Records.csproj" />
+    <InternalsVisibleTo Include="Jarvis.Tests" />
+    <InternalsVisibleTo Include="Jarvis.Host" />
+  </ItemGroup>
+</Project>

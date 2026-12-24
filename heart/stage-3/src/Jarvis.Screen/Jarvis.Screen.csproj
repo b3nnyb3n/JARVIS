@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><UseWindowsForms>true</UseWindowsForms>
+    <!-- The package compiles too late for the pages to be built into the program, so its compiler is called below instead. -->
+    <TypeScriptCompileBlocked>true</TypeScriptCompileBlocked>
+    <PagesOut>$(MSBuildProjectDirectory)\..\..\build\obj\Jarvis.Screen\pages</PagesOut>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="[1.0.4443.33]" />
+    <PackageReference Include="Microsoft.TypeScript.MSBuild" Version="[7.0.1]" PrivateAssets="all" />
+    <ProjectReference Include="..\Jarvis.Contracts\Jarvis.Contracts.csproj" />
+    <None Remove="pages\**" />
+    <EmbeddedResource Include="pages\index.html" LogicalName="index.html" />
+    <EmbeddedResource Include="pages\app.css" LogicalName="app.css" />
+  </ItemGroup>
+  <Target Name="CompilePages" BeforeTargets="AssignTargetPaths" Inputs="pages\app.ts;pages\tsconfig.json" Outputs="$(PagesOut)\app.js">
+    <Exec Command="&quot;$(TscExe)&quot; -p pages\tsconfig.json --outDir &quot;$(PagesOut)&quot;" />
+  </Target>
+  <Target Name="EmbedPages" AfterTargets="CompilePages" BeforeTargets="AssignTargetPaths">
+    <ItemGroup><EmbeddedResource Include="$(PagesOut)\app.js" LogicalName="app.js" /></ItemGroup>
+  </Target>
+</Project>

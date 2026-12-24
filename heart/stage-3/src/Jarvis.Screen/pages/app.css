@@ -1,0 +1,65 @@
+/* All colours and sizes are here, so a richer look later changes this file and not the pages. */
+:root {
+  color-scheme: dark;
+  --back: #14181e; --panel: #1c222b; --raised: #262e39; --line: #35404e; --text: #e8edf3; --soft: #a9b5c3;
+  --good: #57c08a; --wait: #f0b84c; --bad: #ff7a70; --act: #2f6fd6; --act-text: #fff; --stop: #c92a2a;
+  --gap: 12px; --round: 6px;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; }
+body { display: flex; flex-direction: column; background: var(--back); color: var(--text); font: 15px/1.45 "Segoe UI", system-ui, sans-serif; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 17px; letter-spacing: .12em; }
+h2 { font-size: 16px; margin-bottom: 8px; }
+h3 { font-size: 15px; margin: 20px 0 6px; }
+.soft, .state p { color: var(--soft); }
+header { display: flex; align-items: center; gap: var(--gap); padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--line); }
+.state { display: flex; align-items: center; gap: 12px; flex: 1; }
+.dot { width: 14px; height: 14px; border-radius: 50%; background: var(--soft); flex: none; }
+.dot.good { background: var(--good); } .dot.wait { background: var(--wait); } .dot.bad { background: var(--bad); }
+.alert { padding: 10px 16px; background: #4a3712; border-bottom: 1px solid var(--wait); }
+.columns { flex: 1; display: grid; grid-template-columns: 200px minmax(0, 1fr) 340px; min-height: 0; }
+nav { padding: 12px 8px; border-right: 1px solid var(--line); overflow: auto; }
+nav button { display: flex; justify-content: space-between; width: 100%; margin-bottom: 2px; padding: 9px 12px; text-align: left; background: none; border: 0; color: var(--text); }
+nav button:hover { background: var(--panel); }
+nav button[aria-current=page] { background: var(--raised); font-weight: 600; }
+main > .row h2 { margin: 0; }
+main { padding: 18px 22px; overflow: auto; }
+aside { padding: 14px; border-left: 1px solid var(--line); background: var(--panel); overflow: auto; }
+aside section + section { margin-top: 20px; }
+footer { padding: 8px 16px; min-height: 38px; background: var(--panel); border-top: 1px solid var(--line); }
+footer.bad { color: var(--bad); }
+button { font: inherit; padding: 6px 12px; border-radius: var(--round); border: 1px solid var(--line); background: var(--raised); color: var(--text); cursor: pointer; }
+button:hover { border-color: var(--soft); }
+button:disabled { opacity: .5; cursor: default; }
+button.main { background: var(--act); border-color: var(--act); color: var(--act-text); }
+button.stop { background: var(--stop); border-color: var(--stop); color: #fff; font-size: 17px; font-weight: 700; padding: 10px 28px; }
+button.stop:hover { border-color: #fff; }
+:focus-visible { outline: 3px solid #8fb8ff; outline-offset: 1px; }
+input { font: inherit; width: 100%; padding: 7px 10px; border-radius: var(--round); border: 1px solid var(--line); background: var(--back); color: var(--text); }
+input.short { width: 110px; }
+label { display: block; margin: 10px 0 4px; }
+form.row, .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+form.row input:not(.short) { flex: 1; min-width: 180px; }
+.card { padding: 10px 12px; margin-bottom: 8px; border: 1px solid var(--line); border-radius: var(--round); background: var(--raised); }
+.card .row { margin-top: 8px; }
+.count { color: var(--wait); }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 180px; overflow: auto; unicode-bidi: isolate; }
+.text.quote { margin-top: 6px; padding: 6px 8px; background: var(--back); border-radius: var(--round); }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; color: var(--soft); font-weight: 600; }
+th, td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; overflow-wrap: anywhere; }
+th, td > span { white-space: nowrap; }
+form.row, main > .row, main > table { margin-top: 8px; }
+td.number, th.number { width: 64px; font-variant-numeric: tabular-nums; }
+td.time { white-space: nowrap; color: var(--soft); }
+td.act { text-align: right; white-space: nowrap; }
+td.act button + button { margin-left: 6px; }
+.good { color: var(--good); } .wait { color: var(--wait); } .bad { color: var(--bad); }
+.sum { display: flex; flex-wrap: wrap; gap: var(--gap); }
+.sum div { min-width: 130px; padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--round); }
+.sum strong { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+@media (max-width: 1050px) { .columns { grid-template-columns: 160px minmax(0, 1fr) 280px; } main { padding: 14px; } }
+dialog { width: min(900px, 90vw); max-height: 85vh; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: var(--round); }
+dialog .text { max-height: 60vh; margin-bottom: 12px; }

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>JARVIS</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header>
+    <div class="state"><span id="dot" class="dot"></span><div><h1>JARVIS</h1><p id="state">Connecting…</p></div></div>
+    <button id="resume" class="plain" hidden>Resume</button>
+    <button id="stop" class="stop">Stop all</button>
+  </header>
+  <p id="alert" class="alert" role="alert" hidden></p>
+  <div class="columns">
+    <nav id="nav" aria-label="Areas"></nav>
+    <main id="main"></main>
+    <aside aria-label="Always visible">
+      <section><h2>Running</h2><div id="running"></div></section>
+      <section><h2>Waiting for you <span id="count" class="count"></span></h2><div id="waiting"></div></section>
+    </aside>
+  </div>
+  <footer id="said" role="status">Ready.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
