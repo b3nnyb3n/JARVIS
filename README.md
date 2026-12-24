@@ -4,7 +4,13 @@ I'm at the grab everything phase. Putting stuff in place. Early early early rele
 
 JARVIS is an evolving Windows assistant and Android tablet companion. This **public repository is a selected source archive**, including historical releases, detached development candidates and qualification work. It is not a complete installation or a single buildable application.
 
-## Current position — 15 December 2026
+## Latest development — 25 December 2026
+
+**JARVIS Heart: a foundational Windows rebuild.** The active C#/.NET development direction replaces accumulated prototype complexity with a persistent core, unified numbered-action job architecture, separate WebView2 interface and on-demand add-ons. Stage 3 reports 60 passing tests and zero failures using synthetic workloads. Full implementation and acceptance remain ongoing.
+
+Read the [Windows Heart rebuild and engineering checkpoint](docs/rebuild/2026-12-25-HEART-STATUS.md) for architecture, source structure, evidence and outstanding work. The older overview below is retained as historical context; the new Heart source has not yet been published.
+
+## Historical position — 15 December 2026
 
 | Area | Recorded position | Where to start |
 | --- | --- | --- |
