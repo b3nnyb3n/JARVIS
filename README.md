@@ -10,6 +10,10 @@ JARVIS is an evolving Windows assistant and Android tablet companion. This **pub
 
 Read the [Windows Heart rebuild and engineering checkpoint](docs/rebuild/2026-12-25-HEART-STATUS.md) for architecture, source structure, evidence and outstanding work. The older overview below is retained as historical context; the [completed Heart Stage 3 source snapshot](heart/stage-3/) is now published, including all eight projects and build/test scripts.
 
+## Research, capabilities and engineering design
+
+JARVIS is also a research programme, not only a software repository. Explore the [research library](docs/research/), including the [93-entry capability master list](docs/research/59-JARVIS-Capability-Master-List.md), [integrated research programme](docs/research/02-Research-programme-005-integrated-plan.md), and the eight-facet methodology (including six detailed evidence-review subfacets). The [locked six-part software design](docs/design/SOFTWARE-DESIGN-ALL-002.md) and [master-loop draft](docs/design/MASTER-LOOP-DRAFT-001.md) explain the new architecture. Research and design documents retain their historical status; they do not establish implementation or acceptance.
+
 ## Historical position — 15 December 2026
 
 | Area | Recorded position | Where to start |
