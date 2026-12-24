@@ -6,7 +6,7 @@ JARVIS is an evolving Windows assistant and Android tablet companion. This **pub
 
 ## Latest development — 25 December 2026
 
-**JARVIS Heart: a foundational Windows rebuild.** The active C#/.NET development direction replaces accumulated prototype complexity with a persistent core, unified numbered-action job architecture, separate WebView2 interface and on-demand add-ons. Stage 3 reports 60 passing tests and zero failures using synthetic workloads. Full implementation and acceptance remain ongoing.
+**JARVIS Heart: a foundational Windows rebuild.** The active C#/.NET development direction replaces accumulated prototype complexity with a persistent core, unified numbered-action job architecture, separate WebView2 interface and on-demand add-ons. Stage 3 corrective work reports 72 passing tests; Stage 4 reports 92 passing tests and zero failures. The new add-on infrastructure, Windows control and JARVIS Terminal are described in the [Stage 4 engineering checkpoint](docs/rebuild/2026-12-25-STAGE-4.md). Independent review and physical acceptance remain pending; Windows control and Terminal are disabled pending validation. Full implementation and acceptance remain ongoing.
 
 Read the [Windows Heart rebuild and engineering checkpoint](docs/rebuild/2026-12-25-HEART-STATUS.md) for architecture, source structure, evidence and outstanding work. The older overview below is retained as historical context; the [completed Heart Stage 3 source snapshot](heart/stage-3/) is now published, including all eight projects and build/test scripts.
 
