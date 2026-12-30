@@ -1,12 +1,18 @@
-# JARVIS
+# Axiom (JARVIS)
 
-I'm at the grab everything phase. Putting stuff in place. Early early early release....
+Axiom is a Windows assistant with an Android tablet companion in development. This repository keeps the JARVIS name and contains selected source snapshots, research and engineering reports. The latest public Heart source is [Stage 3](heart/stage-3/). The archive does not contain a complete installer.
 
-JARVIS is an evolving Windows assistant and Android tablet companion. This **public repository is a selected source archive**, including historical releases, detached development candidates and qualification work. It is not a complete installation or a single buildable application.
+## Windows development · 31 December 2026
 
-## Latest checkpoint — Stage 6A (25 December 2026)
+The Windows page now brings together **150 commands** that can run without a language model. The wider **0.8.1** Atlas lists **258 commands** across 17 add-ons, with 143 commands linked to tests.
 
-Heart now reports **127 passing tests, zero failures**, with diagnostics, permission-controlled file operations, provenance-aware memory and browser workbenches. Stage 5 introduced model gateway work. See the [Stage 5 and 6A engineering report](docs/rebuild/2026-12-25-STAGE-6A.md). Independent review and physical acceptance remain outstanding. The public source snapshot remains Stage 3.
+A follow-up review found issues in 0.8.1. Corrections and integration work are underway for **0.9.0**. Codex also delivered 17 packages with 125 commands for integration. They are excluded from the 0.8.1 totals.
+
+[Read the Axiom engineering report](docs/rebuild/2026-12-31-AXIOM.md) for the Atlas breakdown, test results and open checks.
+
+## Stage 6A · 25 December 2026
+
+The Stage 6A report recorded **127 passing tests, zero failures**, with diagnostics, permission-controlled file operations, provenance-aware memory and browser workbenches. Stage 5 introduced model gateway work. See the [Stage 5 and 6A engineering report](docs/rebuild/2026-12-25-STAGE-6A.md). Independent review and physical acceptance were outstanding at that checkpoint.
 
 ## Earlier development — 25 December 2026
 
@@ -26,7 +32,7 @@ JARVIS is also a research programme, not only a software repository. Explore the
 | Android tablet | Application baseline **0.47.0**. Later daily-profile, enrollment, composer and recovery work has focused offline qualification. The combined physical daily conversation finish remains open. | [Baseline Android sources](local-tools/candidates/intelligence-v0.47.0/android/app/src/main/java/local/jarvis/nativeapp/) · [Android status and flow](docs/PROJECT_STATUS.md#android-daily-integration) |
 | Android NPU | Separate **0.2.3-harness / build007** completed one bounded CPU-reference / retained-NPU pilot. Windows verified its signed app-reported result; Architecture independently accepted and closed that normal-path milestone. | [Detailed NPU report](docs/npu/BUILD007.md) · [NPU reference source](local-tools/candidates/android-npu-harness-build007/) |
 
-## Added in this update
+## Historical Android and NPU additions
 
 - **18 NPU source files:** Android lifecycle and journal logic, the native LiteRT bridge, signed evidence packaging, Windows collection and verification, and selected synthetic test sources.
 - **Four missing Android daily-integration helpers:** exact-turn reads and profile binding, ordinary-message construction, enrollment protocol and Android setup storage/controller. These are published separately as [run-013 reference fragments](local-tools/candidates/android-daily-run013-reference/).
